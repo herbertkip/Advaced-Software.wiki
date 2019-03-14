@@ -36,7 +36,7 @@ Tutorials:https://www.youtube.com/watch?v=0jamhGf-8ww&list=PLYxzS__5yYQljbuGjaeu
  Web Service
  
  Used moviedb api
- https://github.com/herbertkip/Advaced-Software/blob/master/ASE_LAB4_Final/Screenshots/ASE_Lab4_2.png
+ ![](https://github.com/herbertkip/Advaced-Software/blob/master/ASE_LAB4_Final/Screenshots/ASE_Lab4_2.png)
  https://developers.themoviedb.org/3
  
  This is a database that can be utilized by developers. 
