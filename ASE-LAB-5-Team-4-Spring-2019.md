@@ -12,3 +12,10 @@ Should include both wiki link and a 2-minute video link about the work doneMake 
 
 Firebase authentication 
 Firebase Authentication provides backend services to authenticate users to your app. It supports authentication using  Google, Facebook and Twitter, and Linkedin.
+
+Firebase Auth
+![Auth information](https://github.com/herbertkip/Advaced-Software/blob/master/Firebase%20auth.jpg)
+
+
+Login and Registration UI 
+![Login , Registration](https://github.com/herbertkip/Advaced-Software/blob/master/Lab5loginReg.jpg)
